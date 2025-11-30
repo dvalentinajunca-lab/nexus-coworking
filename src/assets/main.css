@@ -1,0 +1,52 @@
+
+:root {
+  --nexus-bg: #F0D7F4;       
+  --nexus-card: #48186B;    
+  --nexus-btn: #9D5DEA;      
+  --nexus-accent: #77a7a9;    
+  --nexus-text: #ffffff;    
+  --nexus-text-h2: #1b0222;     
+  
+  
+  --nexus-font: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--nexus-bg);
+  color: var(--nexus-text);
+  font-family: var(--nexus-font);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+h1, h3 {
+  color: var(--nexus-text); 
+}
+
+h2, p {
+  color: var(--nexus-text-h2); 
+}
+
+h2{
+  font-size: 25pt;
+}
+.boton-2 {
+background-color: var(--nexus-card);
+}
+
+#planta {
+  background-color: var(--nexus-card);
+}
+
+.card-body{
+  color: var(--nexus-text); 
+}
+label{
+  color: var(--nexus-text-h2);
+}
